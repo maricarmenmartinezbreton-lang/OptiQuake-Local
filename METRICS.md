@@ -1,6 +1,6 @@
 # Public reach metrics
 
-Updated: **2026-11-27T20:28:36.823073+00:00**
+Updated: **2026-11-29T19:42:43.386078+00:00**
 
 These are public/platform-reported counters and may include automated traffic. They are not scientific validation metrics.
 
@@ -14,7 +14,7 @@ These are public/platform-reported counters and may include automated traffic. T
 | GitHub clones (14d) | None |
 | GitHub unique cloners (14d) | None |
 | GitHub release asset downloads | 0 |
-| PyPI downloads (last day) | 1 |
+| PyPI downloads (last day) | 0 |
 | PyPI downloads (last week) | 8 |
 | PyPI downloads (last month) | 27 |
 | Zenodo views | 33 |
