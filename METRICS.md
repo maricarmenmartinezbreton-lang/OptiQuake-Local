@@ -1,6 +1,6 @@
 # Public reach metrics
 
-Updated: **2026-12-16T05:24:06.281239+00:00**
+Updated: **2026-12-17T17:26:57.251972+00:00**
 
 These are public/platform-reported counters and may include automated traffic. They are not scientific validation metrics.
 
