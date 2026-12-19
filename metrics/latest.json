@@ -1,5 +1,5 @@
 {
-  "timestamp_utc": "2026-12-17T17:26:57.251972+00:00",
+  "timestamp_utc": "2026-12-19T16:16:01.147958+00:00",
   "github": {
     "stars": 0,
     "forks": 0,
@@ -11,16 +11,16 @@
     "release_asset_downloads": 0
   },
   "pypi": {
-    "last_day": 0,
-    "last_month": 29,
-    "last_week": 3
+    "last_day": 1,
+    "last_month": 26,
+    "last_week": 1
   },
   "zenodo": {
     "record": 23005112,
     "doi": "10.5281/zenodo.23005112",
     "version": "0.1.2-experimental",
-    "views": 36,
-    "unique_views": 35,
+    "views": 38,
+    "unique_views": 37,
     "downloads": 0,
     "unique_downloads": 0
   }
