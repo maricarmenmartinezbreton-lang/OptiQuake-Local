@@ -1,5 +1,5 @@
 {
-  "timestamp_utc": "2026-12-21T20:35:58.147055+00:00",
+  "timestamp_utc": "2026-12-23T18:26:00.176882+00:00",
   "github": {
     "stars": 0,
     "forks": 0,
@@ -11,9 +11,9 @@
     "release_asset_downloads": 0
   },
   "pypi": {
-    "last_day": 0,
-    "last_month": 26,
-    "last_week": 2
+    "last_day": 2,
+    "last_month": 25,
+    "last_week": 4
   },
   "zenodo": {
     "record": 23005112,
